@@ -17,8 +17,8 @@ cask "remote-mac" do
   app "Remote Mac.app"
   binary "#{appdir}/Remote Mac.app/Contents/MacOS/remote-mac"
   bash_completion "#{appdir}/Remote Mac.app/Contents/Resources/completions/remote-mac.bash"
-  fish_completion "#{appdir}/Remote Mac.app/Contents/Resources/completions/remote-mac.fish"
   zsh_completion "#{appdir}/Remote Mac.app/Contents/Resources/completions/_remote-mac"
+  fish_completion "#{appdir}/Remote Mac.app/Contents/Resources/completions/remote-mac.fish"
 
   uninstall quit: "com.selametsamli.remotemac"
 
