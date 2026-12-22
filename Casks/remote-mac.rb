@@ -1,6 +1,6 @@
 cask "remote-mac" do
-  version "0.3.2"
-  sha256 "fbbaf5b6c72077eb2300f40eccf32c59c5fbfee19e14407a858ef71c4c9a6d3b"
+  version "0.3.3"
+  sha256 "117ff953362f38b1bba7025c443ba378dc91945239d77ab99ef2cd8d96b39b95"
 
   url "https://remotemac.selamet.dev/RemoteMac-#{version}.dmg"
   name "Remote Mac"
