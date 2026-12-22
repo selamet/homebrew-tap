@@ -4,7 +4,7 @@ cask "remote-mac" do
 
   url "https://remotemac.selamet.dev/RemoteMac-#{version}.dmg"
   name "Remote Mac"
-  desc "Use a Mac from an iPhone, iPad or another Mac, with a terminal command to share it"
+  desc "Low-latency remote control from phones, tablets and other computers"
   homepage "https://remotemac.selamet.dev/"
 
   livecheck do
@@ -12,7 +12,7 @@ cask "remote-mac" do
     skip "Updated by scripts/update-tap.sh in selamet/remote-mac"
   end
 
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Remote Mac.app"
   binary "#{appdir}/Remote Mac.app/Contents/MacOS/remote-mac"
